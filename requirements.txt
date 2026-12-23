@@ -1,0 +1,10 @@
+# Versions verified together in this project's development environment
+# (Dec 2026). mediapipe>=0.10.18 is required for the Tasks-API
+# FaceLandmarker with output_facial_transformation_matrixes support;
+# older 0.10.x releases exposed it without blendshapes, and anything
+# pre-0.10 only has the deprecated mp.solutions.face_mesh API that this
+# project deliberately does not use (see src/face_pipeline.py docstring).
+mediapipe>=0.10.18
+opencv-python>=4.9
+numpy>=1.24
+pytest>=7.0
